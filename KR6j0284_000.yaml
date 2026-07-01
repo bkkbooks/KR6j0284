@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0284/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說七俱胝佛母心大准提陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1077.xml
+    old_id: T20n1077
+hash: sha256:5d5875f9fb0550e2e546918d20931dd573037ef3419d11fbfd62314cef52dfaf
