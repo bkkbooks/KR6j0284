@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0284_000.yaml, hash: 'sha256:5d5875f9fb0550e2e546918d20931dd573037ef3419d11fbfd62314cef52dfaf'}
-  - {seq: 1, filename: KR6j0284_001.yaml, hash: 'sha256:e83fae885d96e92df2c410c8b5f92387bb771c5177d0a5214e8973610bcaf5e5'}
+  - {seq: 1, filename: KR6j0284_001.yaml, hash: 'sha256:d722da1c830ae1e2019a5c7650c8bc5ae17a587dd1bbd6b57cb3cfaadff79fda'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0284_001.markers.yaml, hash: 'sha256:211d5771aeb21f17fd6f61aabd206ce72406013a4e70d870539bfa2777e29dd7'}
+  - {seq: 0, role: markers, filename: assets/KR6j0284_000.markers.yaml, hash: 'sha256:8af35a78417e213ae83037c0408414b05f7ad0e3b13dda0dfb5fb533dcb76c35'}
+  - {seq: 1, role: markers, filename: assets/KR6j0284_001.markers.yaml, hash: 'sha256:171493ac234a49d4ee76e3cbb21aa975acc05325564299628cb2104ef1ce9fb6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -47,7 +48,4 @@ table_of_contents:
     尼經'
   type: juan
   level: 1
-hash: sha256:ce535d1cbe209ca1946a7ed02188bf2a663a691d6df6b3b73893ce5d93a32e6b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1c0692bd2fc2af106f761395ddf8ac4df9f53b9edf654c7edfa911f9afd372c4
