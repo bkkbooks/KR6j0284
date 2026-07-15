@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0284/v1
 canonical_location: https://kanripo.org/bkk/KR6j0284/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說七俱胝佛母心大准提陀羅尼經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0284_000.yaml, hash: 'sha256:5d5875f9fb0550e2e546918d20931dd573037ef3419d11fbfd62314cef52dfaf'}
-  - {seq: 1, filename: KR6j0284_001.yaml, hash: 'sha256:d722da1c830ae1e2019a5c7650c8bc5ae17a587dd1bbd6b57cb3cfaadff79fda'}
+  - {seq: 1, filename: KR6j0284_001.yaml, hash: 'sha256:1aa093addef6a6bfc8f2ff26bb3047b56075a410f3ce2516204909099c76585a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0284_000.markers.yaml, hash: 'sha256:8af35a78417e213ae83037c0408414b05f7ad0e3b13dda0dfb5fb533dcb76c35'}
-  - {seq: 1, role: markers, filename: assets/KR6j0284_001.markers.yaml, hash: 'sha256:171493ac234a49d4ee76e3cbb21aa975acc05325564299628cb2104ef1ce9fb6'}
+  - {seq: 1, role: markers, filename: assets/KR6j0284_001.markers.yaml, hash: 'sha256:07912316a6dcaf154a47b6ebbca2e7dcb00b471697a5438cecf552993d6fe1de'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,4 +48,7 @@ table_of_contents:
     尼經'
   type: juan
   level: 1
-hash: sha256:1c0692bd2fc2af106f761395ddf8ac4df9f53b9edf654c7edfa911f9afd372c4
+hash: sha256:02974d9a1111ca6129b72cdd3523f002c0deaf75100e54c198ba261afba500cf
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
